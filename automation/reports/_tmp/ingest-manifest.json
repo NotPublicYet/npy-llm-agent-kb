@@ -1,14 +1,19 @@
 {
-  "run_date": "2026-11-28",
-  "created_total": 6,
-  "skipped_total": 0,
+  "run_date": "2026-11-29",
+  "created_total": 5,
+  "skipped_total": 1,
   "created_files": [
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-28/huggingface-blog/news-2026-11-28-taking-trainium3-to-the-track-generating-videos-with-ltx-2-5.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-28/openclaw-releases/news-2026-11-28-v2026-11-11.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-28/openclaw-releases/news-2026-11-28-openclaw-2026-12-1-beta-1.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-28/openclaw-releases/news-2026-11-28-release-publish-819935f64a4a-1795828734-refactor-test-trim-u.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-28/openclaw-releases/news-2026-11-28-release-publish-1decc861a62c-1795804722.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-28/openclaw-releases/news-2026-11-28-release-publish-a2fe72e97139-1795771958.md"
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-29/openclaw-releases/news-2026-11-29-openclaw-2026-11-12.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-29/openclaw-releases/news-2026-11-29-release-publish-28be8a51ee15-1795922261-fix-verify-chat-stop.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-29/openclaw-releases/news-2026-11-29-release-publish-4a82a8600a48-1795929266-fix-release-bootstra.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-29/openclaw-releases/news-2026-11-29-v2026-12-1-beta-2.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-29/openclaw-releases/news-2026-11-29-release-publish-9a279493175f-1795893932-fix-ios-distinguish.md"
   ],
-  "skipped": []
+  "skipped": [
+    {
+      "reason": "existing_url",
+      "title": "openclaw 2026.11.11",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.11"
+    }
+  ]
 }
