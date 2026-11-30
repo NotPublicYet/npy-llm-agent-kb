@@ -1,19 +1,18 @@
 {
-  "run_date": "2026-11-29",
-  "created_total": 5,
-  "skipped_total": 1,
-  "created_files": [
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-29/openclaw-releases/news-2026-11-29-openclaw-2026-11-12.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-29/openclaw-releases/news-2026-11-29-release-publish-28be8a51ee15-1795922261-fix-verify-chat-stop.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-29/openclaw-releases/news-2026-11-29-release-publish-4a82a8600a48-1795929266-fix-release-bootstra.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-29/openclaw-releases/news-2026-11-29-v2026-12-1-beta-2.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-11-29/openclaw-releases/news-2026-11-29-release-publish-9a279493175f-1795893932-fix-ios-distinguish.md"
-  ],
+  "run_date": "2026-11-30",
+  "created_total": 0,
+  "skipped_total": 2,
+  "created_files": [],
   "skipped": [
     {
       "reason": "existing_url",
-      "title": "openclaw 2026.11.11",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.11"
+      "title": "openclaw 2026.11.12",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.12"
+    },
+    {
+      "reason": "existing_url",
+      "title": "openclaw 2026.12.1-beta.2",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2"
     }
   ]
 }
