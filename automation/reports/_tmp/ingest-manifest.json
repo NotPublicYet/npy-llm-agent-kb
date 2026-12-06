@@ -1,22 +1,17 @@
 {
-  "run_date": "2026-12-05",
-  "created_total": 12,
-  "skipped_total": 1,
+  "run_date": "2026-12-06",
+  "created_total": 2,
+  "skipped_total": 2,
   "created_files": [
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-05/openai-blog/news-2026-12-05-expanding-ai-access-for-california-s-public-servants.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-05/openai-blog/news-2026-12-05-sierra-completes-3-months-of-work-in-2-days-with-codex.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-05/huggingface-blog/news-2026-12-05-ash-a-leading-physical-ai-model-built-for-the-edge.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-05/huggingface-blog/news-2026-12-05-welcome-qwen-4-cutting-edge-intelligence-on-device.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-05/openclaw-releases/news-2026-12-05-openclaw-2026-12-3.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-05/openclaw-releases/news-2026-12-05-v2026-10-35.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-05/openclaw-releases/news-2026-12-05-release-publish-9d6bc0662f60-1796433980.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-05/openclaw-releases/news-2026-12-05-openclaw-2026-12-6-beta-1.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-05/openclaw-releases/news-2026-12-05-release-publish-3bd8d16dd438-1796426788-docs-ollama-clarify.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-05/openclaw-releases/news-2026-12-05-release-publish-a7672f3e51a1-1796433038-refactor-share-setup.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-05/claude-code-releases/news-2026-12-05-v2-1-337.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-05/claude-code-action-releases/news-2026-12-05-v1-0-295.md"
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-06/openai-blog/news-2026-12-06-joint-statement-from-openai-and-anthropic-on-recent-advances.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-06/claude-code-action-releases/news-2026-12-06-v1-0-296.md"
   ],
   "skipped": [
+    {
+      "reason": "existing_url",
+      "title": "openclaw 2026.10.35",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.35"
+    },
     {
       "reason": "existing_url",
       "title": "Claude Code GitHub Action v1.0",
