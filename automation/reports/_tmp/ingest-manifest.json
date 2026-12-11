@@ -1,27 +1,38 @@
 {
-  "run_date": "2026-12-10",
-  "created_total": 19,
-  "skipped_total": 0,
+  "run_date": "2026-12-11",
+  "created_total": 24,
+  "skipped_total": 1,
   "created_files": [
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/openai-blog/news-2026-12-10-honoring-human-rights-defenders.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/openai-blog/news-2026-12-10-openai-and-moonshot-partner-to-introduce-earlier-interventio.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/openai-blog/news-2026-12-10-how-mazda-and-openai-are-rethinking-automotive-design-with-a.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/openai-blog/news-2026-12-10-how-much-water-and-electricity-does-ai-use.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/deepmind-news/news-2026-12-10-alphafold-kinome-mapping-the-internal-wiring-of-the-cell.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/huggingface-blog/news-2026-12-10-qvac-transcribepsy2-more-accurate-multilingual-speech-recogn.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/huggingface-blog/news-2026-12-10-open-standardized-reporting-for-the-eu-ai-office-s-harmful-m.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/huggingface-blog/news-2026-12-10-what-you-can-build-in-24-hours-with-small-language-models-on.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/huggingface-blog/news-2026-12-10-agents-that-wake-up-how-cuga-listens-acts-and-reports-back.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/huggingface-blog/news-2026-12-10-can-your-agent-s-memory-find-the-answer-introducing-recall-e.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/google-ai-blog/news-2026-12-10-try-your-google-ai-ultra-plan-in-eligible-coding-agents.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/google-ai-blog/news-2026-12-10-we-re-co-designing-an-ai-research-assistant-for-policymakers.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/openclaw-releases/news-2026-12-10-openclaw-2026-12-9-beta-2.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/openclaw-releases/news-2026-12-10-openclaw-2026-12-7.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/openclaw-releases/news-2026-12-10-v2026-12-6-1.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/openclaw-releases/news-2026-12-10-release-publish-1681645a754d-1796853285.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/openclaw-releases/news-2026-12-10-release-publish-88ad547ec926-1796856474.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/openclaw-releases/news-2026-12-10-release-publish-da969eb38a44-1796849062.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-10/claude-code-releases/news-2026-12-10-v2-1-341.md"
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/openai-blog/news-2026-12-11-investing-in-san-francisco.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/openai-blog/news-2026-12-11-additional-privacy-information-for-australian-users.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/openai-blog/news-2026-12-11-reconstructing-molecular-structures-with-ai.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/deepmind-news/news-2026-12-11-easing-power-grid-congestion.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/deepmind-news/news-2026-12-11-accurate-robust-transcription-for-real-world-audio.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/huggingface-blog/news-2026-12-11-swarms-solos-messageboards-and-artifactory-when-does-it-help.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/huggingface-blog/news-2026-12-11-petabyte-scale-streaming-copy-from-amazon-s3-to-hugging-face.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/huggingface-blog/news-2026-12-11-the-open-data-behind-nemotron-models.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/huggingface-blog/news-2026-12-11-training-the-next-olmo-with-google-cloud-tpus.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/huggingface-blog/news-2026-12-11-phonon-tts-now-speaks-15-languages.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/huggingface-blog/news-2026-12-11-accelerating-color-s-beta-development-with-open-models.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/google-ai-blog/news-2026-12-11-new-updates-to-synthid-detector.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/google-ai-blog/news-2026-12-11-playground-is-expanding-to-more-countries-and-languages-arou.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/google-ai-blog/news-2026-12-11-search-live-adds-new-visual-responses-for-your-voice-convers.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/google-ai-blog/news-2026-12-11-our-work-with-the-farm-bureau-to-support-u-s-farmers.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/openclaw-releases/news-2026-12-11-v2026-12-12-beta-1.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/openclaw-releases/news-2026-12-11-v2026-12-9.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/openclaw-releases/news-2026-12-11-release-publish-47380a31e789-1796980476-fix-discord-keep-que.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/openclaw-releases/news-2026-12-11-release-publish-76c7719f99b5-1796976029-fix-explain-when-mod.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/openclaw-releases/news-2026-12-11-openclaw-2026-12-9-beta-3.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/openclaw-releases/news-2026-12-11-openclaw-2026-12-8.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/openclaw-releases/news-2026-12-11-release-publish-71aac4f85fc9-1796917973.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/openclaw-releases/news-2026-12-11-release-publish-7fe5298d86c0-1796931908.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-11/claude-code-releases/news-2026-12-11-v2-1-345.md"
   ],
-  "skipped": []
+  "skipped": [
+    {
+      "reason": "existing_url",
+      "title": "openclaw 2026.12.9-beta.1",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.1"
+    }
+  ]
 }
