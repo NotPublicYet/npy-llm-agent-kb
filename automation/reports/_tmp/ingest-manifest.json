@@ -1,42 +1,16 @@
 {
-  "run_date": "2026-12-15",
-  "created_total": 28,
-  "skipped_total": 1,
+  "run_date": "2026-12-16",
+  "created_total": 8,
+  "skipped_total": 0,
   "created_files": [
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openai-blog/news-2026-12-15-the-judgement-bubble.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openai-blog/news-2026-12-15-dynamic-weird-machine-programming.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openai-blog/news-2026-12-15-ai-use-is-accelerating-so-is-the-gap-between-companies.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openai-blog/news-2026-12-15-how-meesho-lets-ai-clear-low-risk-pull-requests.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openai-blog/news-2026-12-15-openai-and-norad-bring-more-holiday-magic-to-norad-tracks-sa.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openai-blog/news-2026-12-15-meet-skydive.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openai-blog/news-2026-12-15-preserving-human-understanding-in-the-age-of-superintelligen.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openai-blog/news-2026-12-15-is-insurance-the-answer.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openai-blog/news-2026-12-15-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-c.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openai-blog/news-2026-12-15-at-coderabbit-a-designer-turns-ideas-into-software-with-code.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openai-blog/news-2026-12-15-how-teams-across-mixi-build-software-with-codex.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/deepmind-news/news-2026-12-15-lyria-4-evolving-music-generation-into-co-production.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/deepmind-news/news-2026-12-15-how-gemini-4-is-helping-scientists-accelerate-their-research.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/huggingface-blog/news-2026-12-15-nvidia-kumo-labs-tabular-language-prediction-model-brings-ta.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/huggingface-blog/news-2026-12-15-ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/huggingface-blog/news-2026-12-15-building-robust-and-domain-adapted-tabular-foundation-models.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/huggingface-blog/news-2026-12-15-introducing-diffusers-js-local-image-video-and-music-generat.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/huggingface-blog/news-2026-12-15-phonon-gets-smaller-open-sourcing-three-text-to-speech-model.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/google-ai-blog/news-2026-12-15-a-more-helpful-creative-agent-in-google-flow.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/google-ai-blog/news-2026-12-15-how-gemini-4-is-helping-scientists-accelerate-their-research.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/google-ai-blog/news-2026-12-15-how-scientists-really-use-ai-according-to-new-data.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/google-ai-blog/news-2026-12-15-3-things-we-learned-from-60-million-ai-interactions.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openclaw-releases/news-2026-12-15-openclaw-2026-12-15-beta-1.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openclaw-releases/news-2026-12-15-openclaw-2026-12-12.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openclaw-releases/news-2026-12-15-release-publish-37ebc85b5e5a-1797317727-fix-enforce-configur.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openclaw-releases/news-2026-12-15-release-publish-4fc1660404f0-1797318907.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/openclaw-releases/news-2026-12-15-release-publish-f19dd252f4e9-1797279743-fix-release-correct.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-15/claude-code-releases/news-2026-12-15-v2-1-347.md"
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/openai-blog/news-2026-12-16-how-deutsche-telekom-turns-conversation-into-connection.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/deepmind-news/news-2026-12-16-gemini-decision-2-a-frontier-decision-model.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/openclaw-releases/news-2026-12-16-openclaw-2026-12-15-beta-2.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/openclaw-releases/news-2026-12-16-openclaw-2026-12-13.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/openclaw-releases/news-2026-12-16-release-publish-27372a1dc16a-1797405204.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/openclaw-releases/news-2026-12-16-release-publish-f3b5cf2e59af-1797392501.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/openclaw-releases/news-2026-12-16-release-publish-b057529102c5-1797408299.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/claude-code-releases/news-2026-12-16-v2-1-348.md"
   ],
-  "skipped": [
-    {
-      "reason": "existing_url",
-      "title": "openclaw 2026.12.11",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.11"
-    }
-  ]
+  "skipped": []
 }
