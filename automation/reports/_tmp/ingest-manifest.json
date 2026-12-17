@@ -1,16 +1,21 @@
 {
-  "run_date": "2026-12-16",
-  "created_total": 8,
+  "run_date": "2026-12-17",
+  "created_total": 13,
   "skipped_total": 0,
   "created_files": [
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/openai-blog/news-2026-12-16-how-deutsche-telekom-turns-conversation-into-connection.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/deepmind-news/news-2026-12-16-gemini-decision-2-a-frontier-decision-model.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/openclaw-releases/news-2026-12-16-openclaw-2026-12-15-beta-2.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/openclaw-releases/news-2026-12-16-openclaw-2026-12-13.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/openclaw-releases/news-2026-12-16-release-publish-27372a1dc16a-1797405204.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/openclaw-releases/news-2026-12-16-release-publish-f3b5cf2e59af-1797392501.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/openclaw-releases/news-2026-12-16-release-publish-b057529102c5-1797408299.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-16/claude-code-releases/news-2026-12-16-v2-1-348.md"
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-17/openai-blog/news-2026-12-17-how-brex-is-testing-daybreak-to-speed-up-security-reviews.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-17/deepmind-news/news-2026-12-17-pushing-the-frontier-of-natural-conversations-with-gemini-li.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-17/deepmind-news/news-2026-12-17-advancing-frontier-cyber-defense-with-gemini-titanium.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-17/huggingface-blog/news-2026-12-17-hugging-face-memo-series.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-17/huggingface-blog/news-2026-12-17-tokenizers-v1-0-0-faster-correct-everywhere.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-17/google-ai-blog/news-2026-12-17-advancing-frontier-cyber-defense-with-gemini-titanium.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-17/openclaw-releases/news-2026-12-17-openclaw-2026-12-15-beta-3.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-17/openclaw-releases/news-2026-12-17-v2026-12-14.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-17/openclaw-releases/news-2026-12-17-release-publish-2ad2a3b440dc-1797485609.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-17/openclaw-releases/news-2026-12-17-release-publish-dc6a19bb95b2-1797475706.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-17/claude-code-releases/news-2026-12-17-v2-1-351.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-17/claude-code-releases/news-2026-12-17-v2-1-350.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-17/claude-code-releases/news-2026-12-17-v2-1-349.md"
   ],
   "skipped": []
 }
