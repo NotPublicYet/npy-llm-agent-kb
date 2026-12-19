@@ -1,27 +1,27 @@
 {
-  "run_date": "2026-12-18",
+  "run_date": "2026-12-19",
   "created_total": 13,
   "skipped_total": 1,
   "created_files": [
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-18/openai-blog/news-2026-12-18-global-post-election-report.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-18/openai-blog/news-2026-12-18-perfectted-is-making-ai-everyone-s-advantage.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-18/huggingface-blog/news-2026-12-18-arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-promp.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-18/huggingface-blog/news-2026-12-18-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-18/huggingface-blog/news-2026-12-18-granite-switch-4-1-2-augmenting-frontier-models-with-granite.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-18/huggingface-blog/news-2026-12-18-mapping-the-ai-evaluation-ecosystem-expertise-access-and-ope.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-18/huggingface-blog/news-2026-12-18-smolswarm-learning-to-collaborate-through-self-distillation.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-18/google-ai-blog/news-2026-12-18-introducing-embeddinggemma-for-biomedicine.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-18/google-ai-blog/news-2026-12-18-try-the-new-google-finance-app-on-ios-for-real-time-market-d.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-18/google-ai-blog/news-2026-12-18-what-artists-taught-us-about-creative-tools-in-2026.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-18/openclaw-releases/news-2026-12-18-v2026-12-18-beta-1.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-18/openclaw-releases/news-2026-12-18-release-publish-d72f8b9fa98e-1797559160.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-18/claude-code-releases/news-2026-12-18-v2-1-352.md"
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-19/openai-blog/news-2026-12-19-staying-in-the-loop-measuring-human-oversight-of-agent-media.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-19/openai-blog/news-2026-12-19-how-we-built-intelligent-ui-in-chatgpt.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-19/openai-blog/news-2026-12-19-introducing-gpt-live-1-2-with-full-duplex-video.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-19/openai-blog/news-2026-12-19-how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-19/openai-blog/news-2026-12-19-qodo-reviews-code-1-5x-as-fast-with-50-fewer-tokens.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-19/openai-blog/news-2026-12-19-market-beyond-your-means.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-19/openai-blog/news-2026-12-19-from-better-models-to-faster-inference-with-etched.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-19/huggingface-blog/news-2026-12-19-the-finest-qwen4-harness-adapters-a-single-lora-adapter-for.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-19/google-ai-blog/news-2026-12-19-google-s-2026-year-in-review-research-breakthroughs-for-the.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-19/openclaw-releases/news-2026-12-19-openclaw-2026-12-15.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-19/openclaw-releases/news-2026-12-19-release-publish-699970f5413c-1797588233.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-19/openclaw-releases/news-2026-12-19-release-publish-d18c59aa15ea-1797578267.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-19/claude-code-releases/news-2026-12-19-v2-1-353.md"
   ],
   "skipped": [
     {
       "reason": "existing_url",
-      "title": "openclaw 2026.12.14",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.14"
+      "title": "openclaw 2026.12.18-beta.1",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.1"
     }
   ]
 }
