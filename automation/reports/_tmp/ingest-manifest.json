@@ -1,16 +1,28 @@
 {
-  "run_date": "2026-12-21",
-  "created_total": 2,
+  "run_date": "2026-12-22",
+  "created_total": 14,
   "skipped_total": 1,
   "created_files": [
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-21/openclaw-releases/news-2026-12-21-v2026-12-18-beta-3.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-21/openclaw-releases/news-2026-12-21-release-publish-cfedd3117f60-1797834384.md"
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openai-blog/news-2026-12-22-introducing-openai-voyager.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openai-blog/news-2026-12-22-gpt-ada-helps-physicists-make-progress-on-decades-old-proble.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openai-blog/news-2026-12-22-the-next-generation-of-game-development.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openai-blog/news-2026-12-22-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openai-blog/news-2026-12-22-introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybr.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/huggingface-blog/news-2026-12-22-up-to-4-5x-faster-lfm3-on-laptops-and-phones-with-dflash2-dr.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/huggingface-blog/news-2026-12-22-from-prompt-to-action-agentic-control-of-microduck-in-isaac.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/google-ai-blog/news-2026-12-22-70-of-our-most-helpful-tips-and-prompts-of-2026.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openclaw-releases/news-2026-12-22-openclaw-2026-12-17.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openclaw-releases/news-2026-12-22-openclaw-2026-11-34.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openclaw-releases/news-2026-12-22-release-publish-42e2b13e0dad-1797844882.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openclaw-releases/news-2026-12-22-release-publish-7c15c96c843e-1797848641.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/claude-code-releases/news-2026-12-22-v2-1-355.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/claude-code-releases/news-2026-12-22-v2-1-354.md"
   ],
   "skipped": [
     {
       "reason": "existing_url",
-      "title": "openclaw 2026.12.16",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.16"
+      "title": "openclaw 2026.12.18-beta.3",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.3"
     }
   ]
 }
