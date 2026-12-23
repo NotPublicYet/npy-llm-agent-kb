@@ -1,28 +1,19 @@
 {
-  "run_date": "2026-12-22",
-  "created_total": 14,
-  "skipped_total": 1,
+  "run_date": "2026-12-23",
+  "created_total": 11,
+  "skipped_total": 0,
   "created_files": [
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openai-blog/news-2026-12-22-introducing-openai-voyager.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openai-blog/news-2026-12-22-gpt-ada-helps-physicists-make-progress-on-decades-old-proble.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openai-blog/news-2026-12-22-the-next-generation-of-game-development.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openai-blog/news-2026-12-22-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openai-blog/news-2026-12-22-introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybr.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/huggingface-blog/news-2026-12-22-up-to-4-5x-faster-lfm3-on-laptops-and-phones-with-dflash2-dr.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/huggingface-blog/news-2026-12-22-from-prompt-to-action-agentic-control-of-microduck-in-isaac.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/google-ai-blog/news-2026-12-22-70-of-our-most-helpful-tips-and-prompts-of-2026.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openclaw-releases/news-2026-12-22-openclaw-2026-12-17.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openclaw-releases/news-2026-12-22-openclaw-2026-11-34.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openclaw-releases/news-2026-12-22-release-publish-42e2b13e0dad-1797844882.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/openclaw-releases/news-2026-12-22-release-publish-7c15c96c843e-1797848641.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/claude-code-releases/news-2026-12-22-v2-1-355.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-22/claude-code-releases/news-2026-12-22-v2-1-354.md"
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-23/openai-blog/news-2026-12-23-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-23/openai-blog/news-2026-12-23-an-update-on-openai-s-approach-to-safety-cases.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-23/openai-blog/news-2026-12-23-opening-an-openai-office-in-canada.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-23/deepmind-news/news-2026-12-23-bringing-real-time-security-oversight-to-ai-agents.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-23/openclaw-releases/news-2026-12-23-release-publish-8b729fbaa856-1798008366.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-23/openclaw-releases/news-2026-12-23-openclaw-2026-12-21-beta-1.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-23/openclaw-releases/news-2026-12-23-openclaw-2026-12-18.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-23/openclaw-releases/news-2026-12-23-release-publish-9955cb44cf13-1797935390.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-23/openclaw-releases/news-2026-12-23-release-publish-b0698cd2e1c0-1797952445.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-23/claude-code-releases/news-2026-12-23-v2-1-357.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-23/claude-code-releases/news-2026-12-23-v2-1-356.md"
   ],
-  "skipped": [
-    {
-      "reason": "existing_url",
-      "title": "openclaw 2026.12.18-beta.3",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.3"
-    }
-  ]
+  "skipped": []
 }
