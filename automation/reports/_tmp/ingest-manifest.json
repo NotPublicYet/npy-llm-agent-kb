@@ -1,20 +1,18 @@
 {
-  "run_date": "2026-12-29",
-  "created_total": 6,
+  "run_date": "2026-12-30",
+  "created_total": 4,
   "skipped_total": 1,
   "created_files": [
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-29/google-ai-blog/news-2026-12-29-6-ways-to-stick-to-your-2027-resolutions-with-search.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-29/openclaw-releases/news-2026-12-29-openclaw-2026-12-23.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-29/openclaw-releases/news-2026-12-29-release-publish-02545f24b57a-1798524138.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-29/openclaw-releases/news-2026-12-29-openclaw-2026-12-24-beta-3.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-29/openclaw-releases/news-2026-12-29-release-publish-1535191e741a-1798443864-fix-apply-saved-plug.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-29/openclaw-releases/news-2026-12-29-release-publish-4be0e67bc2cc-1798516689-feat-onnx-export-gli.md"
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-30/google-ai-blog/news-2026-12-30-60-of-our-biggest-announcements-in-2026.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-30/google-ai-blog/news-2026-12-30-the-latest-ai-news-we-announced-in-december-2026.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-30/openclaw-releases/news-2026-12-30-v2026-12-24.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-30/openclaw-releases/news-2026-12-30-release-publish-95cc1691b135-1798597564.md"
   ],
   "skipped": [
     {
       "reason": "existing_url",
-      "title": "openclaw 2026.12.24-beta.2",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.2"
+      "title": "openclaw 2026.12.22",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.22"
     }
   ]
 }
