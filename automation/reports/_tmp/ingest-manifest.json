@@ -1,18 +1,16 @@
 {
-  "run_date": "2026-12-30",
-  "created_total": 4,
+  "run_date": "2026-12-31",
+  "created_total": 2,
   "skipped_total": 1,
   "created_files": [
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-30/google-ai-blog/news-2026-12-30-60-of-our-biggest-announcements-in-2026.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-30/google-ai-blog/news-2026-12-30-the-latest-ai-news-we-announced-in-december-2026.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-30/openclaw-releases/news-2026-12-30-v2026-12-24.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-30/openclaw-releases/news-2026-12-30-release-publish-95cc1691b135-1798597564.md"
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-31/openclaw-releases/news-2026-12-31-release-publish-4ac7314c6636-1798687401.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-31/openclaw-releases/news-2026-12-31-release-publish-3d9fbd9ecf51-1798676228-fix-transcribe-voice.md"
   ],
   "skipped": [
     {
       "reason": "existing_url",
-      "title": "openclaw 2026.12.22",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.22"
+      "title": "openclaw 2026.12.24",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24"
     }
   ]
 }
