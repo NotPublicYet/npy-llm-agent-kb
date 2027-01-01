@@ -1,16 +1,17 @@
 {
-  "run_date": "2026-12-31",
-  "created_total": 2,
-  "skipped_total": 1,
+  "run_date": "2027-01-01",
+  "created_total": 9,
+  "skipped_total": 0,
   "created_files": [
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-31/openclaw-releases/news-2026-12-31-release-publish-4ac7314c6636-1798687401.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2026-12-31/openclaw-releases/news-2026-12-31-release-publish-3d9fbd9ecf51-1798676228-fix-transcribe-voice.md"
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/huggingface-blog/news-2027-01-01-agentic-resource-discovery-1-0-and-banyan-connecting-agents.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-openclaw-2026-12-26.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-release-publish-940539e25228-1798788419.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-release-publish-8ed534614816-1798778015-fix-keep-surviving-c.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-openclaw-2026-12-25.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-openclaw-2026-11-36.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-release-publish-1312ec2e35bf-1798717955.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-release-publish-651d0d4aa4ff-1798714807.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-release-publish-e0af1829d431-1798754811.md"
   ],
-  "skipped": [
-    {
-      "reason": "existing_url",
-      "title": "openclaw 2026.12.24",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24"
-    }
-  ]
+  "skipped": []
 }
