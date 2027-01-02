@@ -1,17 +1,18 @@
 {
-  "run_date": "2027-01-01",
-  "created_total": 9,
-  "skipped_total": 0,
+  "run_date": "2027-01-02",
+  "created_total": 4,
+  "skipped_total": 1,
   "created_files": [
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/huggingface-blog/news-2027-01-01-agentic-resource-discovery-1-0-and-banyan-connecting-agents.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-openclaw-2026-12-26.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-release-publish-940539e25228-1798788419.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-release-publish-8ed534614816-1798778015-fix-keep-surviving-c.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-openclaw-2026-12-25.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-openclaw-2026-11-36.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-release-publish-1312ec2e35bf-1798717955.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-release-publish-651d0d4aa4ff-1798714807.md",
-    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-01/openclaw-releases/news-2027-01-01-release-publish-e0af1829d431-1798754811.md"
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-02/openclaw-releases/news-2027-01-02-openclaw-2027-1-1-beta-1.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-02/openclaw-releases/news-2027-01-02-openclaw-2026-12-27.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-02/openclaw-releases/news-2027-01-02-release-publish-1e9ad2323c77-1798801292-fix-ui-name-what-the.md",
+    "/home/runner/work/npy-llm-agent-kb/npy-llm-agent-kb/90_inbox/2027-01-02/openclaw-releases/news-2027-01-02-release-publish-c00b4626e91c-1798813439.md"
   ],
-  "skipped": []
+  "skipped": [
+    {
+      "reason": "existing_url",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery"
+    }
+  ]
 }
